@@ -1,0 +1,22 @@
+{
+  "name": "hepsiburada-signup-automation",
+  "version": "1.0.0",
+  "description": "Automated Hepsiburada signup with multiple workers",
+  "main": "hepsiburada.js",
+  "scripts": {
+    "start": "node hepsiburada.js",
+    "install-browsers": "npx playwright install chromium"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "hepsiburada"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}
